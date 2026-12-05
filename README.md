@@ -1,16 +1,19 @@
-## Hi there 👋
+## Tara Splint 🐢
 
-<!--
-**TaraAlcira/TaraAlcira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+MSc Computer Science at Leiden University, specialising in bioinformatics and AI. Currently writing my thesis at the LUMC on pancreas MRI. Previously BSc Artificial Intelligence at the University of Amsterdam, cum laude.
 
-Here are some ideas to get you started:
+My interest is computer vision for medical imaging, and more broadly in getting something useful out of data that starts out messy.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Selected work
+
+- **[NuclIQ](https://github.com/TaraAlcira/nucliq)**: browser-based segmentation of
+  fluorescence microscopy images, built on CellPose 2.0.
+- **[PerceptronsRevisited](https://github.com/TaraAlcira/PerceptronsRevisited)**: BSc thesis.
+  Whether CNNs and Vision Transformers can separate connected from disconnected spirals,
+  the case Minsky and Papert used against perceptrons.
+- **[Pixels2Patterns](https://github.com/TaraAlcira/Pixels2Patterns)**: translating images
+  into music through affective text.
+- **[nereus-lustrum](https://github.com/TaraAlcira/nereus-lustrum)**: anniversary site built
+  and shipped for A.S.R. Nereus.
+
+Python · PyTorch · medical imaging · Amsterdam
