@@ -6,8 +6,6 @@ My interest is computer vision for medical imaging, and more broadly in getting 
 
 ### Selected work
 
-- **[NuclIQ](https://github.com/TaraAlcira/nucliq)**: browser-based segmentation of
-  fluorescence microscopy images, built on CellPose 2.0.
 - **[PerceptronsRevisited](https://github.com/TaraAlcira/PerceptronsRevisited)**: BSc thesis.
   Whether CNNs and Vision Transformers can separate connected from disconnected spirals,
   the case Minsky and Papert used against perceptrons.
